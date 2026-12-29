@@ -130,6 +130,24 @@
       text-align: right;
     }
 
+    /* Keep the hero's skills on one line on desktop.
+       Smaller screens retain natural wrapping. */
+    @media (min-width: 900px) {
+      .hero-bottom {
+        grid-template-columns: minmax(max-content, 1fr) max-content;
+        gap: clamp(20px, 2.5vw, 40px);
+      }
+
+      .hero-title {
+        white-space: nowrap;
+      }
+
+      .hero-skills {
+        white-space: nowrap;
+        font-size: clamp(0.68rem, 1.1vw, 0.82rem);
+      }
+    }
+
     /* GENERAL */
 
     section {
