@@ -4,8 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Stephanie Behr | German Language & Brand Specialist</title>
-  <meta name="description" content="Stephanie Behr is a German language and brand specialist working in transcreation, brand language, localization, SEO and AI-enabled content workflows.">
+  <title>Stephanie Behr | German Transcreation & Brand Language</title>
+  <meta name="description" content="Berlin-based German language and brand specialist for creative concepting, digital storytelling, transcreation, localization, SEO, GEO and AI content strategy.">
+  <link rel="canonical" href="https://stphbhr.de/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Stephanie Behr | Global brands. Local voice.">
+  <meta property="og:description" content="German language and brand specialist for creative concepting, transcreation, brand language, localization, SEO and AI content strategy.">
+  <meta property="og:url" content="https://stphbhr.de/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Stephanie Behr | Global brands. Local voice.">
+  <meta name="twitter:description" content="Creative concepting, German transcreation, localization, SEO and AI content strategy.">
 
   <style>
     :root {
@@ -172,7 +180,7 @@
 
     .service {
       display: grid;
-      grid-template-columns: 1fr 2fr;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
       gap: 45px;
       padding: 38px 0;
       border-bottom: 1px solid var(--light-grey);
@@ -199,18 +207,18 @@
 
     .expertise-grid {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 2px;
-      background: var(--white);
     }
 
     .expertise-item {
       min-height: 330px;
-      padding: 36px;
+      padding: clamp(24px, 2.6vw, 36px);
       background: var(--soft-grey);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+      gap: 32px;
     }
 
     .expertise-number {
@@ -221,9 +229,10 @@
     }
 
     .expertise-item h3 {
-      font-size: clamp(2rem, 3.3vw, 3.5rem);
+      font-size: clamp(1.8rem, 3.3vw, 3.5rem);
       line-height: 0.95;
       letter-spacing: -0.055em;
+      overflow-wrap: anywhere;
       max-width: 500px;
     }
 
@@ -334,7 +343,7 @@
       margin-bottom: 35px;
     }
 
-    .contact h2 {
+    .contact .contact-title {
       font-size: clamp(4rem, 10vw, 10rem);
       line-height: 0.85;
       letter-spacing: -0.07em;
@@ -391,8 +400,15 @@
         padding: 22px 0;
       }
 
+      nav {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 16px;
+      }
+
       .nav-links {
-        display: none;
+        flex-wrap: wrap;
+        gap: 12px 20px;
       }
 
       .hero {
@@ -401,14 +417,13 @@
       }
 
       h1 {
-        font-size: clamp(4.1rem, 21vw, 7rem);
+        font-size: clamp(2.5rem, 15vw, 7rem);
       }
 
       .hero-bottom,
       .section-grid,
-      .service,
-      .expertise-grid,
       .timeline-item,
+      .service,
       .credentials {
         grid-template-columns: 1fr;
       }
@@ -433,6 +448,7 @@
 
       .service {
         gap: 12px;
+        padding: 28px 0;
       }
 
       .expertise-item {
@@ -465,6 +481,20 @@
         margin-top: 75px;
       }
     }
+    @media (max-width: 600px) {
+      .expertise-grid { grid-template-columns: 1fr; }
+      .expertise-item { min-height: 210px; }
+      .contact .contact-title { font-size: clamp(2.6rem, 11vw, 4rem); }
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--orange);
+      outline-offset: 5px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
   </style>
 </head>
 
@@ -473,7 +503,7 @@
 
   <div class="page">
 
-    <nav>
+    <nav aria-label="Main navigation">
       <a class="logo" href="#">STEPHANIE BEHR.</a>
 
       <div class="nav-links">
@@ -505,7 +535,7 @@
         </div>
 
         <div class="hero-skills">
-          TRANSCREATION · BRAND LANGUAGE · LOCALIZATION · SEO · AI-ENABLED CONTENT
+          CREATIVE CONCEPTING · TRANSCREATION · BRAND LANGUAGE · LOCALIZATION · SEO & GEO · AI CONTENT STRATEGY
         </div>
 
       </div>
@@ -517,9 +547,7 @@
 
       <div class="section-grid">
 
-        <div class="section-label">
-          01 / ABOUT
-        </div>
+        <h2 class="section-label">01 / ABOUT</h2>
 
         <div>
 
@@ -528,34 +556,29 @@
           </div>
 
           <div class="body-copy">
-
             <p>
-              I'm a German language and brand specialist with more than 15 years
-              of experience across copywriting, editorial content, digital marketing
+              I'm a German language and brand specialist with more than 15 years of
+              experience across copywriting, editorial content, digital marketing
               and localization.
             </p>
-
             <p>
-              I work with international brands and agencies to turn global ideas
-              into German content that feels local without losing what makes the
-              brand distinctive. That can mean transcreating a campaign, shaping
-              tone of voice, localizing a digital product or optimizing content
-              for search.
+              From creative concepts, campaign messaging and digital storytelling to
+              tone of voice and digital experiences, I develop and adapt content that feels local
+              without losing what makes the brand distinctive. I also help brands
+              make their German content more discoverable across traditional and
+              AI-powered search.
             </p>
-
             <p>
-              My work increasingly combines human language expertise with
-              AI-enabled workflows. I use technology where it adds value, while
-              bringing the cultural judgment, creativity and brand understanding
-              needed to turn output into content that actually works.
+              I work with AI throughout the content creation process: developing
+              creative briefs, prompts and editorial guidelines for AI-driven
+              content generation, and refining the resulting content for brand
+              voice, cultural relevance and linguistic quality.
             </p>
-
             <p>
-              As an experienced German Language Lead, I also help global teams
-              build and maintain consistent language, terminology and quality
-              across content and channels.
+              As an experienced German Language Lead, I support international
+              teams with language strategy, editorial direction, terminology
+              and quality frameworks across channels.
             </p>
-
           </div>
 
         </div>
@@ -565,143 +588,70 @@
     </section>
 
 
-    <section id="services">
-
+    <section id="services" aria-labelledby="services-heading">
       <div class="section-grid">
-
-        <div class="section-label">
-          02 / SERVICES
-        </div>
-
+        <h2 class="section-label" id="services-heading">02 / SERVICES</h2>
         <div class="services">
-
-          <div class="service">
-            <h3>Transcreation &<br>Brand Language</h3>
-            <p>
-              Campaigns, marketing copy, tone of voice and brand messaging
-              shaped for German audiences.
-            </p>
-          </div>
-
-          <div class="service">
-            <h3>Localization &<br>Digital Experiences</h3>
-            <p>
-              Websites, apps, UI and digital products that feel natural,
-              intuitive and on-brand in German.
-            </p>
-          </div>
-
-          <div class="service">
-            <h3>SEO &<br>Content</h3>
-            <p>
-              German content creation, adaptation and optimization with
-              language, search intent and brand voice in mind.
-            </p>
-          </div>
-
-          <div class="service">
-            <h3>AI &<br>Language</h3>
-            <p>
-              Harnessing AI-powered workflows while preserving the human
-              judgment, cultural nuance and brand voice that make content work.
-            </p>
-          </div>
-
+          <article class="service">
+            <h3>Creative Concepting &amp; Direction</h3>
+            <p>Developing creative concepts and campaign narratives, using digital storytelling to bring a brand’s ideas to life.</p>
+          </article>
+          <article class="service">
+            <h3>Transcreation &amp; Brand Language</h3>
+            <p>Campaigns, marketing copy, tone of voice and brand messaging shaped for German audiences.</p>
+          </article>
+          <article class="service">
+            <h3>Localization &amp; Digital Experiences</h3>
+            <p>Websites, apps, UI and digital products that feel natural, intuitive and on-brand in German.</p>
+          </article>
+          <article class="service">
+            <h3>SEO &amp; AI Search Optimization</h3>
+            <p>Creating German content that balances search intent, readability and brand voice, combining keyword research with traditional SEO and generative engine optimization (GEO).</p>
+          </article>
+          <article class="service">
+            <h3>AI &amp; Content Strategy</h3>
+            <p>From creative briefs, prompts and language guidelines to editorial refinement – harnessing AI-powered workflows while preserving the human judgment, cultural nuance and brand voice that make content work.</p>
+          </article>
         </div>
-
       </div>
-
     </section>
 
-
-    <section id="expertise">
-
+    <section id="expertise" aria-labelledby="expertise-heading">
       <div class="section-grid">
-
-        <div class="section-label">
-          03 / EXPERTISE
-        </div>
-
+        <h2 class="section-label" id="expertise-heading">03 / EXPERTISE</h2>
         <div>
-
           <div class="expertise-grid">
-
-            <div class="expertise-item">
+            <article class="expertise-item">
               <div class="expertise-number">01</div>
-
-              <h3>
-                BRAND &<br>
-                CONTENT
-              </h3>
-
-              <p>
-                COPYWRITING · CAMPAIGNS · EDITORIAL · TONE OF VOICE
-              </p>
-            </div>
-
-
-            <div class="expertise-item">
+              <h3>BRAND &amp;<br>CREATIVE</h3>
+              <p>CONCEPTING · COPYWRITING · DIGITAL STORYTELLING · TONE OF VOICE</p>
+            </article>
+            <article class="expertise-item">
               <div class="expertise-number">02</div>
-
-              <h3>
-                DIGITAL &<br>
-                LOCALIZATION
-              </h3>
-
-              <p>
-                UI · APPS · PLATFORMS · E-COMMERCE
-              </p>
-            </div>
-
-
-            <div class="expertise-item">
+              <h3>DIGITAL &amp;<br>LOCALIZATION</h3>
+              <p>UI · APPS · PLATFORMS · E-COMMERCE</p>
+            </article>
+            <article class="expertise-item">
               <div class="expertise-number">03</div>
-
-              <h3>
-                LANGUAGE<br>
-                LEADERSHIP
-              </h3>
-
-              <p>
-                STRATEGY · TERMINOLOGY · QUALITY · BRAND CONSISTENCY
-              </p>
-            </div>
-
-
-            <div class="expertise-item">
+              <h3>LANGUAGE<br>LEADERSHIP</h3>
+              <p>STRATEGY · TERMINOLOGY · QUALITY · BRAND CONSISTENCY</p>
+            </article>
+            <article class="expertise-item">
               <div class="expertise-number">04</div>
-
-              <h3>
-                AI &<br>
-                SEO
-              </h3>
-
-              <p>
-                AI-ENABLED WORKFLOWS · CONTENT OPTIMIZATION · SEARCH
-              </p>
-            </div>
-
+              <h3>AI &amp;<br>SEARCH</h3>
+              <p>AI CONTENT STRATEGY · SEO · GEO · OPTIMIZATION</p>
+            </article>
           </div>
-
-          <div class="industry-note">
-            Experience across global sports, lifestyle, technology,
-            gaming and digital brands.
-          </div>
-
+          <p class="industry-note">Experience across global sports, lifestyle, technology, gaming and digital brands.</p>
         </div>
-
       </div>
-
     </section>
-
 
     <section id="experience">
 
       <div class="section-grid">
 
-        <div class="section-label">
-          04 / SELECTED EXPERIENCE
-        </div>
+        <h2 class="section-label">04 / SELECTED EXPERIENCE</h2>
 
         <div>
 
@@ -719,8 +669,7 @@
               </div>
 
               <div class="timeline-focus">
-                Transcreation · Copywriting · Localization ·
-                Language Leadership · SEO
+                Creative Concepting · Transcreation · Copywriting · Localization · Language Leadership · SEO & GEO · AI Content Strategy
               </div>
 
             </div>
@@ -751,8 +700,8 @@
               </div>
 
               <div class="timeline-role">
-                <h3>Editorial Lead</h3>
-                <span>Amorelie.de</span>
+                <h3>Lead Editor</h3>
+                <span>Sonoma Internet</span>
               </div>
 
               <div class="timeline-focus">
@@ -854,13 +803,9 @@
 
     <div class="contact-inner">
 
-      <div class="section-label">
-        05 / CONTACT
-      </div>
+      <h2 class="section-label">05 / CONTACT</h2>
 
-      <h2>
-        LET'S TALK.
-      </h2>
+      <h2 class="contact-title">LET'S TALK.</h2>
 
       <div class="contact-details">
 
